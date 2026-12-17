@@ -12,3 +12,6 @@ def home():
 @app.get("/tasks")
 def get_tasks():
     return tasks
+@app.get("/tasks/filter")
+def filter_tasks():
+    return {"message": "Task filter feature"}
